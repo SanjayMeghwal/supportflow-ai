@@ -1,5 +1,7 @@
 # SupportFlow AI — Project Context
 
+> **Source of truth:** [`docs/V2_PLAN.md`](V2_PLAN.md) is the master plan for SupportFlow v2 and wins over this file wherever they disagree (for example: hosting, LLM provider/model, embedding runtime, driver and LangGraph version). Progress is tracked in [`docs/PROGRESS.md`](PROGRESS.md). This file describes the original v1 vision and is kept for background.
+
 ## 1. Executive Summary & Vision
 **SupportFlow AI** is an enterprise-grade, production-oriented AI customer-support and operations platform. It demonstrates how modern software and AI engineering converge to build an end-to-end operational product rather than a prototype chatbot or toy tutorial.
 
